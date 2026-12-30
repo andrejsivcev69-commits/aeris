@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#233329">
+  <title>Рельеф — студия ландшафтной архитектуры</title>
+  <meta name="description" content="Частные сады Москвы и Подмосковья. Концепции студии «Рельеф», ландшафтное проектирование, озеленение и уход за садом.">
+  <link rel="icon" href="assets/relief.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <section class="hero" id="home" aria-label="Студия Рельеф">
+      <div class="landscape" aria-hidden="true">
+        <img src="assets/pine.jpg" fetchpriority="high" alt="">
+      </div>
+      <header>
+        <a class="brand" href="#home"><img src="assets/relief.svg" alt="">Рельеф</a>
+        <nav id="navigation" aria-label="Основное меню">
+          <a href="#projects">Проекты</a><a href="#services">Услуги</a>
+          <a href="#studio">О студии</a><a href="#contact">Контакты</a>
+        </nav>
+        <button class="pill outline" data-brief>Обсудить проект</button>
+        <button class="menu" aria-label="Меню" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+      </header>
+      <div class="intro">
+        <h1><span>Сады в гармонии</span> <em>с природой</em></h1>
+        <p>Ландшафтное проектирование и&nbsp;озеленение<br> в&nbsp;Москве и&nbsp;Подмосковье</p>
+        <a class="pill light" href="#projects">Смотреть проекты</a>
+      </div>
+      <div class="hero-footer">
+        <button class="caption" aria-haspopup="dialog">
+          <svg width="20" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 10c0 5.2-8 12.2-8 12.2S4 15.2 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>
+          <span><b>Сосновый бор</b><span class="place">Истра, 24 сотки</span></span>
+        </button>
+      </div>
+    </section>
+    <section id="projects" class="section">
+      <h2>Избранные <em>проекты</em></h2>
+      <div class="gallery">
+        <button class="project" aria-haspopup="dialog">
+          <span class="photo"><img loading="lazy" src="assets/pine.jpg" alt="Каменные ступени под соснами"></span>
+          <span class="name">Сосновый бор</span><span class="meta">Истра, 24 сотки</span>
+        </button>
+        <button class="project" aria-haspopup="dialog">
+          <span class="photo"><img loading="lazy" src="assets/water.jpg" alt="Деревянная терраса и пруд под деревьями"></span>
+          <span class="name">Тихая вода</span><span class="meta">Жуковка, 18 соток</span>
+        </button>
+        <button class="project" aria-haspopup="dialog">
+          <span class="photo"><img loading="lazy" src="assets/meadow.jpg" alt="Тропинка среди цветущих трав"></span>
+          <span class="name">Луговой сад</span><span class="meta">Звенигород, 32 сотки</span>
+        </button>
+      </div>
+    </section>
+    <section id="services" class="section split">
+      <h2>Услуги</h2>
+      <div>
+        <details open><summary>Проектирование</summary><p>Изучаем рельеф, почву и освещённость. Предлагаем план сада, показываем будущие виды с террасы и из окон. После согласования готовим чертежи, план посадок и смету.</p></details>
+        <details><summary>Благоустройство</summary><p>Готовим участок, отводим лишнюю воду и прокладываем коммуникации. Устраиваем дорожки, площадки и подпорные стенки, устанавливаем освещение и полив.</p></details>
+        <details><summary>Озеленение</summary><p>Подбираем деревья и кустарники в питомниках, размечаем цветники и высаживаем растения. Составляем календарь полива на первые месяцы, пока сад приживается.</p></details>
+        <details><summary>Уход за садом</summary><p>Весной обрезаем кустарники и обновляем мульчу. Летом следим за поливом и состоянием цветников. Осенью готовим посадки и систему полива к зиме.</p></details>
+      </div>
+    </section>
+    <section class="section split" id="studio">
+      <img src="assets/studio.jpg" loading="lazy" alt="Эскиз сада на столе ландшафтного архитектора">
+      <div>
+        <h2>О студии</h2>
+        <p>«Рельеф» — московская студия ландшафтной архитектуры. Мы проектируем частные сады и ведём работы на участке от первой разметки до посадки последнего дерева.</p>
+        <p>Знакомство начинаем с прогулки по участку. Смотрим, куда падает вечерний свет, где после дождя стоит вода и какие тропинки вы уже протоптали. Так на плане появляются места для длинного стола, утреннего кофе или тихой скамьи в тени.</p>
+        <button class="pill dark" data-brief>Обсудить проект</button>
+      </div>
+    </section>
+  </main>
+  <footer class="section" id="contact">
+    <div class="split">
+      <h2>Расскажите<br><em>о своём саде</em></h2>
+      <div class="contact">
+        <p>Москва и Московская область</p>
+        <a href="mailto:relief@example.com">relief@example.com</a>
+        <button data-brief class="pill light">Обсудить проект</button>
+      </div>
+    </div>
+    <div class="footnote">
+      <a class="brand" href="#home"><img src="assets/relief.svg" alt="">Рельеф</a>
+      <small>Демо-портфолио. Студия, проекты и адрес почты вымышлены.</small>
+      <a href="#home">Наверх</a>
+    </div>
+  </footer>
+  <dialog id="case" aria-labelledby="case-name">
+    <button class="close" aria-label="Закрыть"></button>
+    <img class="case-img" alt="">
+    <div class="inner">
+      <span class="meta"></span>
+      <h2 id="case-name"></h2>
+      <p class="idea"></p><p class="plants"></p>
+      <button class="pill dark" data-brief>Обсудить похожий сад</button>
+    </div>
+  </dialog>
+  <dialog id="brief" aria-labelledby="brief-name">
+    <button class="close" aria-label="Закрыть"></button>
+    <div class="inner">
+      <h2 id="brief-name">Обсудить проект</h2>
+      <p class="note">Демоверсия. Форма подготовит текст заявки на вашем устройстве. Данные никуда не отправляются.</p>
+      <form>
+        <label>Где находится участок?<input name="location" required maxlength="100" placeholder="Например, Истринский район" pattern=".*\S.*"></label>
+        <label>Площадь в сотках<input name="size" required type="number" step="any" min="0.01" max="100000" placeholder="15"></label>
+        <label>Какая услуга нужна?
+          <select name="service"><option>Сад под ключ</option><option>Проектирование</option><option>Благоустройство</option><option>Озеленение</option><option>Уход за садом</option></select>
+        </label>
+        <label>Пожелания<textarea name="wishes" rows="3" maxlength="1600" placeholder="Что хочется сохранить или изменить?"></textarea></label>
+        <button class="pill dark">Подготовить заявку</button>
+      </form>
+      <div class="result" hidden>
+        <label>Текст заявки<textarea rows="8" readonly></textarea></label>
+        <div class="actions"><button class="pill dark copy">Скопировать</button><a class="pill outline" download="relief.txt">Скачать .txt</a></div>
+        <button class="edit">Изменить заявку</button>
+        <span role="status"></span>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

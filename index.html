@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f7f3">
+  <title>aeris — веб-дизайнер и разработчик</title>
+  <meta name="description" content="Портфолио веб-дизайнера и фронтенд-разработчика. Избранные сайты, 3D-презентации и анимация интерфейсов.">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="profile.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 2.8v18.4M4.5 13.5l7.5 7.7 7.5-7.7"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="screen" viewBox="0 0 24 24"><rect x="2" y="3.5" width="20" height="14" rx="2"/><path d="M12 18v3M7 21h10"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><rect x="6" y="1.5" width="12" height="21" rx="2.5"/><path d="M11 19.5h2"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M2 12h20M12 2v20"/></symbol>
+  </svg>
+  <a class="skip" href="#work">Перейти к работам</a>
+  <div class="mast">
+    <header class="wrap">
+      <a class="logo" href="#top"><img src="assets/mark.svg" alt="" width="36" height="36"><span data-name>aeris</span></a>
+      <nav id="nav" aria-label="Основное меню">
+        <a href="#top" aria-current="location">Главная</a>
+        <a href="#work">Работы</a>
+        <a href="#about">Обо мне</a>
+        <a href="#services">Услуги</a>
+      </nav>
+      <div class="right">
+        <button class="pill black contact" data-brief><span class="wide">Обсудить проект</span><span class="short">Бриф</span><svg class="icon"><use href="#ne"/></svg></button>
+        <button class="menu" aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+      </div>
+    </header>
+    <main>
+      <section id="home" aria-labelledby="job">
+        <div class="wrap">
+          <div class="intro">
+            <div class="status"><span data-status></span></div>
+            <h1 id="job">Веб-дизайнер<br>и разработчик<span class="period">.</span></h1>
+            <p data-intro></p>
+            <div class="hero-actions">
+              <a class="pill red" href="#work">Смотреть работы<svg class="icon"><use href="#down"/></svg></a>
+              <button class="reel-button" aria-haspopup="dialog">
+                <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 5.2Q7.5 3.8 8.9 4.6L20 11.1Q21.3 12 20 12.9L8.9 19.4Q7.5 20.2 7.5 18.8Z"/></svg></span>
+                Шоурил <span class="time">0:18</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="portrait" aria-hidden="true">
+          <img src="assets/ethan.webp" alt="" fetchpriority="high" width="1254" height="1254">
+        </div>
+      </section>
+      <section id="work" class="wrap block">
+        <div class="section-top">
+          <h2>Избранные работы</h2>
+          <button class="all" aria-controls="projects" aria-expanded="false">
+            <span>Все работы</span>
+            <svg class="icon" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>
+          </button>
+        </div>
+        <div id="projects"></div>
+        <template id="card">
+          <a class="card" aria-haspopup="dialog">
+            <div class="cover">
+              <img alt="" loading="lazy">
+              <span class="go"><svg class="icon"><use href="#ne"/></svg></span>
+            </div>
+            <h3></h3>
+            <p></p>
+          </a>
+        </template>
+        <noscript>Для просмотра интерактивных проектов включи JavaScript.</noscript>
+      </section>
+      <section id="about" class="wrap split block">
+        <h2>Обо мне</h2>
+        <div class="bio">
+          <p></p><p></p>
+          <div class="tools" aria-label="Инструменты"><span>Figma</span><span>JavaScript</span><span>React</span><span>Three.js</span><span>GSAP</span></div>
+        </div>
+      </section>
+      <section id="services" class="wrap split block">
+        <h2>Услуги</h2>
+        <div class="services">
+          <details name="service">
+            <summary>Сайт под ключ<svg class="icon"><use href="#plus"/></svg></summary>
+            <p>Помогу собрать материалы, продумать структуру и выбрать визуальный стиль. Соберу сайт, проверю на телефоне и компьютере, подготовлю к публикации.</p>
+          </details>
+          <details name="service">
+            <summary>Дизайн интерфейсов<svg class="icon"><use href="#plus"/></svg></summary>
+            <p>Сначала соберу прототип, чтобы проверить путь от первого экрана до заказа. Затем подготовлю макеты для разных экранов, компоненты и состояния элементов в Figma.</p>
+          </details>
+          <details name="service">
+            <summary>Фронтенд-разработка<svg class="icon"><use href="#plus"/></svg></summary>
+            <p>Сверстаю сайт по готовому макету, подключу формы и данные. Для каталога или сложного продукта разработаю фильтры, калькулятор или конфигуратор.</p>
+          </details>
+          <details name="service">
+            <summary>3D и анимация<svg class="icon"><use href="#plus"/></svg></summary>
+            <p>Покажу продукт в движении. Добавлю вращение модели, смену материалов или разборку на детали при прокрутке. Для слабых устройств подготовлю облегчённую версию.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="call">
+          <h2>Обсудим проект<span class="period">?</span></h2>
+          <button class="pill red" data-brief>Заполнить бриф<svg class="icon"><use href="#ne"/></svg></button>
+        </div>
+        <a id="email" hidden></a>
+        <div class="bottom">
+          <a class="logo" href="#top"><img src="assets/mark.svg" alt="" width="32" height="32"><span data-name>aeris</span></a>
+          <a href="#top">Наверх<svg class="icon up"><use href="#down"/></svg></a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <dialog id="viewer" aria-labelledby="project-title">
+    <div class="toolbar">
+      <div><b id="project-title"></b><span>Концепт</span></div>
+      <div class="switch" aria-label="Размер экрана" role="group">
+        <button aria-pressed="true" aria-label="На компьютере" title="На компьютере"><svg class="icon"><use href="#screen"/></svg></button>
+        <button aria-pressed="false" aria-label="На телефоне" title="На телефоне"><svg class="icon"><use href="#phone"/></svg></button>
+      </div>
+      <a target="_blank" rel="noopener" aria-label="Открыть в новой вкладке"><span>В новой вкладке</span><svg class="icon"><use href="#ne"/></svg></a>
+      <button class="close" aria-label="Закрыть проект" autofocus><svg class="icon"><use href="#cross"/></svg></button>
+    </div>
+    <div class="stage"></div>
+  </dialog>
+  <dialog id="film" aria-label="Шоурил">
+    <button class="close" aria-label="Закрыть видео" autofocus><svg class="icon"><use href="#cross"/></svg></button>
+    <video src="assets/showreel.mp4" controls playsinline muted preload="none" aria-label="Шоурил. Nord Haus, Daytona, Рельеф, Vektor и Пенка"></video>
+  </dialog>
+  <dialog id="brief" aria-labelledby="brief-name">
+    <button class="close" aria-label="Закрыть бриф"><svg class="icon"><use href="#cross"/></svg></button>
+    <h2 id="brief-name">Обсудить проект</h2>
+    <form>
+      <label>Что нужно сделать?
+        <select name="service"><option>Сайт под ключ</option><option>Дизайн интерфейсов</option><option>Фронтенд-разработка</option><option>3D и анимация</option><option>Другое</option></select>
+      </label>
+      <label>Пара слов о проекте
+        <textarea name="task" rows="4" required maxlength="1200" placeholder="Например, нужен сайт для студии керамики с каталогом и записью на занятия"></textarea>
+      </label>
+      <label>Как с тобой связаться?
+        <input name="contact" maxlength="160" placeholder="Почта или ник в Telegram" required>
+      </label>
+      <p class="hint">Бриф можно скопировать или скачать. Данные останутся на этом устройстве.</p>
+      <button class="pill black">Составить бриф<svg class="icon"><use href="#ne"/></svg></button>
+    </form>
+    <div class="result" hidden>
+      <pre tabindex="0"></pre>
+      <div class="outputs">
+        <a class="pill red" hidden id="send">Открыть почту<svg class="icon"><use href="#ne"/></svg></a>
+        <button class="pill black" id="copy">Скопировать</button>
+        <a class="pill outline" id="save" download="Brief.txt">Скачать .txt</a>
+      </div>
+      <p class="feedback" role="status"></p>
+      <button id="back">Изменить бриф</button>
+    </div>
+  </dialog>
+</body>
+</html>
